@@ -1,6 +1,15 @@
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { GitHubIcon, LinkedInIcon, MailIcon } from "@/components/ui/Icons";
-import { about, commitsThisYear, education, focusAreas, profile, projects, skillCategories } from "@/data/portfolio";
+import {
+  about,
+  certifications,
+  commitsThisYear,
+  education,
+  focusAreas,
+  profile,
+  projects,
+  skillCategories,
+} from "@/data/portfolio";
 
 export function About() {
   const technologies = new Set(skillCategories.flatMap((category) => category.skills)).size;
@@ -56,6 +65,20 @@ export function About() {
                       {item.details?.length ? (
                         <p className="mt-1 text-[0.95rem] text-body">{item.details.join(" · ")}</p>
                       ) : null}
+                    </li>
+                  ))}
+                </ul>
+              </>
+            ) : null}
+
+            {certifications.length > 0 ? (
+              <>
+                <h3 className="mt-10 text-xl font-semibold text-ink">Certifications</h3>
+                <ul className="mt-5 space-y-4">
+                  {certifications.map((cert) => (
+                    <li key={cert.name} className="border-l-[3px] border-brand py-1 pl-4">
+                      <p className="text-[1.05rem] font-semibold text-ink">{cert.name}</p>
+                      <p className="text-[0.95rem] text-muted">{cert.issuer}</p>
                     </li>
                   ))}
                 </ul>

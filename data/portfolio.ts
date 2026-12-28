@@ -28,6 +28,8 @@ export type Education = {
   details?: string[];
 };
 
+export type Certification = { name: string; issuer: string };
+
 export type Experience = {
   company: string;
   role: string;
@@ -114,6 +116,8 @@ export const education: Education[] = [
     details: ["Batch Topper"],
   },
 ];
+
+export const certifications: Certification[] = [{ name: "Certified Ethical Hacker (CEH)", issuer: "EC-Council" }];
 
 export const experience: Experience[] = [
   {
