@@ -71,7 +71,7 @@ export const profile: Profile = {
   name: "Hazam Liaqat",
   roles: ["AI Engineer", "Machine Learning Engineer", "Certified Ethical Hacker"],
   headline:
-    "I build custom machine learning models and AI-powered products that work on real, messy data and can actually be deployed.",
+    "I build LLM applications, AI agents and RAG systems in Python, focused on what makes generative AI work in production: retrieval, tool calling, testing and guardrails.",
   quote: "If you have an idea, I can turn it into a working AI product.",
   linkedin: "https://www.linkedin.com/in/hazamliaqat",
   github: "https://github.com/Hazammm",
