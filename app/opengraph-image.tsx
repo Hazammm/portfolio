@@ -10,7 +10,7 @@ export const contentType = "image/png";
 export default async function OpenGraphImage() {
   const root = process.cwd();
   const [photo, regular, bold] = await Promise.all([
-    readFile(join(root, "assets/headshot.jpg")),
+    readFile(join(root, "assets/hazam-liaqat.jpg")),
     readFile(join(root, "node_modules/@fontsource/inter/files/inter-latin-400-normal.woff")),
     readFile(join(root, "node_modules/@fontsource/inter/files/inter-latin-700-normal.woff")),
   ]);

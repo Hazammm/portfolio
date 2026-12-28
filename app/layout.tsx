@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Inter } from "next/font/google";
-import headshot from "@/assets/headshot.jpg";
+import headshot from "@/assets/hazam-liaqat.jpg";
 import { profile } from "@/data/portfolio";
 import { siteUrl } from "@/lib/site";
 import "./globals.css";

@@ -1,6 +1,6 @@
 import type { CSSProperties } from "react";
 import Image from "next/image";
-import headshot from "@/assets/headshot.jpg";
+import headshot from "@/assets/hazam-liaqat.jpg";
 import { Typewriter } from "@/components/ui/Typewriter";
 import { DownloadIcon } from "@/components/ui/Icons";
 import { commitsThisYear, experience, profile, projects } from "@/data/portfolio";
