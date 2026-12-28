@@ -147,6 +147,17 @@ export const experience: Experience[] = [
     ],
   },
   {
+    company: "chimpgroup",
+    role: "Generative AI Engineer",
+    period: "Jun 2026",
+    type: "Volunteer",
+    highlights: [
+      "Volunteered as a Gen AI engineer and quality assurance specialist for QDrive, an AI-powered vehicle rental platform",
+      "Tested features, reported defects and validated bug fixes",
+      "Contributed to AI-powered features that improved reliability, functionality and the overall user experience",
+    ],
+  },
+  {
     company: "IT Pinch",
     role: "CHFI (Computer Hacking Forensic Investigator)",
     location: "On-site",

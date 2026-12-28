@@ -26,7 +26,13 @@ export function Experience() {
                       {item.period}
                     </span>
                     {item.type ? (
-                      <span className="text-xs font-semibold tracking-wider text-brand uppercase">{item.type}</span>
+                      <span
+                        className={`text-xs font-semibold tracking-wider uppercase ${
+                          item.type === "Volunteer" ? "text-muted" : "text-brand"
+                        }`}
+                      >
+                        {item.type}
+                      </span>
                     ) : null}
                   </div>
                 </div>
