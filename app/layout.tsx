@@ -12,7 +12,7 @@ const inter = Inter({
 
 const title = `${profile.name} | AI Engineer`;
 const description =
-  "Hazam Liaqat is an AI engineer and Certified Ethical Hacker (CEH) building LLM agents, RAG systems and machine learning models that ship, with security built in.";
+  "Hazam Liaqat is an AI engineer building LLM applications, AI agents and RAG systems with LangGraph, FastAPI and MCP, and a Certified Ethical Hacker (CEH).";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -26,6 +26,9 @@ export const metadata: Metadata = {
     "AI Engineer",
     "Machine Learning Engineer",
     "LLM agents",
+    "RAG",
+    "LangGraph",
+    "Model Context Protocol",
     "Computer Vision",
     "Certified Ethical Hacker",
     "CEH",

@@ -37,7 +37,7 @@ export default async function OpenGraphImage() {
             AI Engineer · Certified Ethical Hacker
           </div>
           <div style={{ fontSize: 30, marginTop: 32, lineHeight: 1.4 }}>
-            LLM agents, RAG and machine learning that ships, built with security in mind.
+            LLM applications, AI agents and RAG systems with LangGraph, FastAPI and MCP.
           </div>
         </div>
         {/* eslint-disable-next-line @next/next/no-img-element */}
