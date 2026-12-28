@@ -16,8 +16,8 @@ Personal portfolio of **Hazam Liaqat**, AI Engineer and Certified Ethical Hacker
 ## Features
 
 - Responsive single-page layout with light and dark themes
-- Experience timeline, filterable projects and skill breakdowns
-- Downloadable resume
+- Experience timeline, certifications, filterable projects and skill breakdowns
+- Downloadable resume and a visit counter
 - Static prerendering, SEO metadata and a generated social preview image
 - Keyboard navigation, skip link and reduced-motion support
 
