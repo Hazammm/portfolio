@@ -343,6 +343,21 @@ export const projects: Project[] = [
     tags: ["8086 Assembly", "emu8086"],
     repo: "https://github.com/Hazammm/DigitalClock",
   },
+  {
+    title: "FlyRank Search Intelligence",
+    group: "ml",
+    label: "Search Ranking / ML Pipeline",
+    started: "2026-08",
+    summary:
+      "Applied ML work from FlyRank’s search intelligence track: what makes content rank and get discovered on Google Search.",
+    highlights: [
+      "Framed a search-ranking question as an ML task with a written research question and a data contract",
+      "Explored an anonymised slice of real FlyRank search data in Python on Google Colab",
+      "Built and scored a baseline model, then tied the weekly work together in a capstone notebook",
+    ],
+    tags: ["Python", "Pandas", "Jupyter", "Google Colab"],
+    repo: "https://github.com/Hazammm/flyrank-ml-internship",
+  },
 ];
 
 export const proficiencies: Proficiency[] = [
