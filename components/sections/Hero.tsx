@@ -1,8 +1,11 @@
+import type { CSSProperties } from "react";
 import Image from "next/image";
 import headshot from "@/assets/headshot.jpg";
 import { Typewriter } from "@/components/ui/Typewriter";
 import { DownloadIcon } from "@/components/ui/Icons";
 import { commitsThisYear, experience, profile, projects } from "@/data/portfolio";
+
+const delay = (ms: number) => ({ "--d": `${ms}ms` }) as CSSProperties;
 
 export function Hero() {
   const stats = [
@@ -16,19 +19,23 @@ export function Hero() {
     <section id="top" aria-label="Introduction" className="hero-gradient text-white">
       <div className="shell grid items-center gap-12 pt-14 pb-12 sm:pt-16 lg:grid-cols-[minmax(0,1fr)_auto] lg:pt-20">
         <div className="max-w-3xl">
-          <h1 className="text-5xl font-bold tracking-tight sm:text-6xl" translate="no">
+          <h1 className="rise-in text-5xl font-bold tracking-tight sm:text-6xl" translate="no">
             {profile.name}
           </h1>
-          <p className="mt-4 text-2xl font-semibold sm:text-3xl">
+          <p className="rise-in mt-4 text-2xl font-semibold sm:text-3xl" style={delay(80)}>
             <Typewriter words={profile.roles} />
           </p>
-          <p className="mt-6 text-lg leading-relaxed font-light sm:text-xl">{profile.headline}</p>
+          <p className="rise-in mt-6 text-lg leading-relaxed font-light sm:text-xl" style={delay(160)}>
+            {profile.headline}
+          </p>
 
-          <blockquote className="mt-8 rounded-r-lg border-l-4 border-white/70 bg-white/10 px-5 py-4 text-lg leading-relaxed italic">
+          <blockquote
+            style={delay(240)}
+            className="rise-in mt-8 rounded-r-lg border-l-4 border-white/70 bg-white/10 px-5 py-4 text-lg leading-relaxed italic">
             “{profile.quote}”
           </blockquote>
 
-          <div className="mt-8 flex flex-wrap gap-3">
+          <div className="rise-in mt-8 flex flex-wrap gap-3" style={delay(320)}>
             <a
               href="#projects"
               className="rounded-lg bg-white px-6 py-3 font-semibold text-[#0058c4] shadow-sm transition-colors hover:bg-blue-50 focus-visible:outline-white"
@@ -55,7 +62,7 @@ export function Hero() {
           </div>
         </div>
 
-        <div className="justify-self-center lg:justify-self-end">
+        <div className="rise-in justify-self-center lg:justify-self-end" style={delay(200)}>
           <Image
             src={headshot}
             alt={`Portrait of ${profile.name}`}
@@ -68,7 +75,7 @@ export function Hero() {
       </div>
 
       <div className="shell">
-        <dl className="flex flex-wrap gap-x-12 gap-y-6 border-t border-white/20 pt-8 pb-12">
+        <dl className="rise-in flex flex-wrap gap-x-12 gap-y-6 border-t border-white/20 pt-8 pb-12" style={delay(400)}>
           {stats.map((stat) => (
             <div key={stat.label} className="flex flex-col-reverse">
               <dt className="mt-1 text-xs font-medium tracking-wider text-blue-100 uppercase">{stat.label}</dt>
