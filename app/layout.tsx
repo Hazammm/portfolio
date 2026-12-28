@@ -51,6 +51,13 @@ export const metadata: Metadata = {
     description,
   },
   robots: { index: true, follow: true },
+  // Search Console ownership tags, set as Vercel environment variables when needed.
+  verification: {
+    ...(process.env.GOOGLE_SITE_VERIFICATION ? { google: process.env.GOOGLE_SITE_VERIFICATION } : {}),
+    ...(process.env.BING_SITE_VERIFICATION
+      ? { other: { "msvalidate.01": process.env.BING_SITE_VERIFICATION } }
+      : {}),
+  },
 };
 
 export const viewport: Viewport = {
