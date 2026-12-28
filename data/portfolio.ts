@@ -39,6 +39,8 @@ export type Experience = {
   /** Employment type shown under the dates, e.g. "Internship". Optional. */
   type?: string;
   highlights: string[];
+  /** Skills shown as chips under the bullets. Optional. */
+  skills?: string[];
 };
 
 export type ProjectGroup = "genai" | "ml" | "vision" | "software";
@@ -132,6 +134,7 @@ export const experience: Experience[] = [
       "Used tool calling so the agent creates tickets, assigns work and writes docs",
       "Worked on AI that generated interactive virtual worlds with avatars and spatial audio",
     ],
+    skills: ["Generative AI", "Performance Benchmarking"],
   },
   {
     company: "FlyRank AI",
@@ -145,6 +148,7 @@ export const experience: Experience[] = [
       "Debugged and resolved application issues in Linux-based development and deployment environments",
       "Delivered features iteratively within an agile team on a live production application",
     ],
+    skills: ["Retrieval-Augmented Generation (RAG)", "Large Language Models (LLM)"],
   },
   {
     company: "chimpgroup",
@@ -168,6 +172,7 @@ export const experience: Experience[] = [
       "Conducted vulnerability assessments on internal systems and documented findings for remediation",
       "Implemented access control lists (ACLs) and managed user privilege policies",
     ],
+    skills: ["Incident Response", "Social Engineering"],
   },
   {
     company: "Fiverr",
@@ -178,6 +183,7 @@ export const experience: Experience[] = [
       "Managed end-to-end delivery of technical projects, coordinating timelines, requirements and client deliverables",
       "Communicated with international clients to gather specifications and keep every project aligned",
     ],
+    skills: ["Project Planning", "Freelancing"],
   },
 ];
 

@@ -44,6 +44,15 @@ export function Experience() {
                     </li>
                   ))}
                 </ul>
+                {item.skills?.length ? (
+                  <ul className="mt-5 flex flex-wrap gap-2" aria-label="Skills">
+                    {item.skills.map((skill) => (
+                      <li key={skill} className="rounded-md bg-chip px-2 py-0.5 text-xs font-medium text-chip-ink">
+                        {skill}
+                      </li>
+                    ))}
+                  </ul>
+                ) : null}
               </article>
             </li>
           ))}
