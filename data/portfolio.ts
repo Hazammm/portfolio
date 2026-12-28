@@ -31,9 +31,11 @@ export type Education = {
 export type Experience = {
   company: string;
   role: string;
-  location: string;
+  /** e.g. "Remote" or "On-site". Optional. */
+  location?: string;
   period: string;
-  type: "Internship" | "Freelance" | "Full-time" | "Part-time" | "Volunteer";
+  /** Employment type shown under the dates, e.g. "Internship". Optional. */
+  type?: string;
   highlights: string[];
 };
 
@@ -138,6 +140,18 @@ export const experience: Experience[] = [
       "Designed and integrated RESTful APIs to support dynamic frontend functionality and AI model serving",
       "Debugged and resolved application issues in Linux-based development and deployment environments",
       "Delivered features iteratively within an agile team on a live production application",
+    ],
+  },
+  {
+    company: "IT Pinch",
+    role: "CHFI (Computer Hacking Forensic Investigator)",
+    location: "On-site",
+    period: "Mar 2026 – May 2026",
+    highlights: [
+      "Assisted in incident response: threat containment, eradication and system recovery",
+      "Monitored network traffic with Wireshark and identified anomalous patterns and intrusion attempts",
+      "Conducted vulnerability assessments on internal systems and documented findings for remediation",
+      "Implemented access control lists (ACLs) and managed user privilege policies",
     ],
   },
 ];

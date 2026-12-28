@@ -19,13 +19,15 @@ export function Experience() {
                   <div>
                     <h3 className="text-xl font-bold text-ink">{item.company}</h3>
                     <p className="mt-1 text-[1.05rem] font-medium text-brand">{item.role}</p>
-                    <p className="text-sm text-muted">{item.location}</p>
+                    {item.location ? <p className="text-sm text-muted">{item.location}</p> : null}
                   </div>
                   <div className="flex flex-col items-start gap-2 sm:items-end">
                     <span className="rounded-full border border-accent/40 bg-accent-soft px-3 py-1 text-sm font-medium text-accent-ink">
                       {item.period}
                     </span>
-                    <span className="text-xs font-semibold tracking-wider text-brand uppercase">{item.type}</span>
+                    {item.type ? (
+                      <span className="text-xs font-semibold tracking-wider text-brand uppercase">{item.type}</span>
+                    ) : null}
                   </div>
                 </div>
                 <ul className="mt-5 space-y-2.5">
