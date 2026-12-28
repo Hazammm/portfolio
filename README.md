@@ -1,67 +1,55 @@
-# Hazam Liaqat's Portfolio
+# Hazam Liaqat | Portfolio
 
-Personal portfolio of **Hazam Liaqat**, AI Engineer: LLM agents, computer vision, speech AI and machine learning that ships.
+Personal portfolio of **Hazam Liaqat**, AI Engineer and Certified Ethical Hacker (CEH).
 
-Built with **Next.js 16**, **React 19**, **TypeScript** and **Tailwind CSS v4**, and deployed on **Vercel**.
+**Live site:** [hazamliaqat-portfolio.vercel.app](https://hazamliaqat-portfolio.vercel.app)
+
+![Portfolio preview](docs/preview.jpg)
+
+## Tech Stack
+
+- [Next.js 16](https://nextjs.org) (App Router) and React 19
+- TypeScript
+- Tailwind CSS v4
+- Deployed on [Vercel](https://vercel.com)
 
 ## Features
 
-- Hero with rotating titles, quick stats and a portrait
-- About, experience timeline, filterable projects, skills, achievements and contact sections
-- Light and dark themes that remember the visitor's choice
-- Fully static: every page is prerendered at build time
-- Responsive from phones to wide screens, keyboard accessible, and respects reduced-motion settings
-- SEO metadata, a generated social preview image, sitemap and robots.txt
+- Responsive single-page layout with light and dark themes
+- Experience timeline, filterable projects and skill breakdowns
+- Downloadable resume
+- Static prerendering, SEO metadata and a generated social preview image
+- Keyboard navigation, skip link and reduced-motion support
 
-## Editing the content
+## Getting Started
 
-All of the site's text lives in one file: [`data/portfolio.ts`](data/portfolio.ts).
-Change it and the whole site updates. No component changes needed.
-
-| To change | Edit |
-| --- | --- |
-| Name, titles, headline, links | `profile` |
-| About paragraphs and focus areas | `about`, `focusAreas` |
-| Jobs and internships | `experience` |
-| Projects (grouped and filterable) | `projects`, `projectGroups` |
-| Skills and the usage bars | `skillCategories`, `usageBars` |
-| Achievements | `achievements` |
-| Education (hidden while empty) | `education` |
-
-Optional extras:
-
-- **Email:** set `profile.email` to show it in the Connect card and Contact section.
-- **CV download:** put `resume.pdf` in `public/` and set `profile.resumeUrl` to `"/resume.pdf"` to add a "Download CV" button.
-- **Photo:** replace `assets/headshot.jpg`.
-
-## Running locally
+Requires Node.js 20.9 or later.
 
 ```bash
 npm install
 npm run dev
 ```
 
-Then open http://localhost:3000.
+Open [http://localhost:3000](http://localhost:3000). Create a production build with `npm run build`.
 
-Other commands: `npm run build` (production build), `npm start` (serve the build) and `npm run typecheck`.
-
-## Project structure
+## Project Structure
 
 ```
-app/            layout, page, global styles, social image, icon, sitemap, robots
-components/
-  layout/       navbar and footer
-  sections/     one component per page section
-  ui/           icons, theme toggle, typewriter, reveal-on-scroll
-data/           portfolio.ts, all site content
-lib/            site URL, navigation and date helpers
-assets/         headshot
+app/          layout, page, global styles and metadata routes
+components/   layout, page sections and UI building blocks
+data/         portfolio.ts, all site content
+lib/          shared helpers
+assets/       images
+public/       static files, including the resume
+docs/         README assets
 ```
 
-## Deployment
+All content (profile, experience, projects, skills and education) lives in [`data/portfolio.ts`](data/portfolio.ts).
 
-The site deploys on Vercel from the `main` branch. The Vercel project uses:
+## Contact
 
-- **Framework preset:** Next.js
+- LinkedIn: [linkedin.com/in/hazamliaqat](https://www.linkedin.com/in/hazamliaqat)
+- GitHub: [github.com/Hazammm](https://github.com/Hazammm)
+- Email: [bscsf23m01@gmail.com](mailto:bscsf23m01@gmail.com)
 
-Every push to `main` triggers a new production deployment.
+© 2026 Hazam Liaqat. All rights reserved.
