@@ -8,7 +8,7 @@ export function Achievements() {
         <SectionHeading id="achievements-title">Achievements &amp; Recognition</SectionHeading>
         <ul className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3" data-reveal>
           {achievements.map((item) => (
-            <li key={item.title} className="rounded-xl border border-l-4 border-line border-l-accent bg-surface p-6 shadow-sm">
+            <li key={item.title} className="card-lift rounded-xl border border-l-4 border-line border-l-accent bg-surface p-6 shadow-sm">
               <div>
                 <h3 className="text-lg leading-snug font-semibold text-ink">{item.title}</h3>
                 <p className="mt-2 leading-relaxed text-muted">{item.detail}</p>

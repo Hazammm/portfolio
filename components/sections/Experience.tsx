@@ -14,7 +14,7 @@ export function Experience() {
                 aria-hidden="true"
                 className="absolute top-7 left-0 size-6 rounded-full border-[5px] border-page-alt bg-brand"
               />
-              <article className="rounded-xl border border-line bg-surface p-6 shadow-sm sm:p-7">
+              <article className="card-lift rounded-xl border border-line bg-surface p-6 shadow-sm sm:p-7">
                 <div className="flex flex-wrap items-start justify-between gap-4">
                   <div>
                     <h3 className="text-xl font-bold text-ink">{item.company}</h3>

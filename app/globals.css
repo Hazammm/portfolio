@@ -110,6 +110,32 @@
     }
   }
 
+  /* Cards rise slightly on hover (pointer devices only) */
+  .card-lift {
+    transition:
+      transform 0.25s ease,
+      box-shadow 0.25s ease,
+      border-color 0.25s ease;
+  }
+
+  @media (hover: hover) {
+    .card-lift:hover {
+      transform: translateY(-4px);
+      border-color: color-mix(in srgb, var(--brand) 30%, var(--line));
+      box-shadow: 0 16px 32px -14px rgb(15 23 42 / 0.22);
+    }
+
+    .dark .card-lift:hover {
+      box-shadow: 0 16px 32px -14px rgb(0 0 0 / 0.6);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .card-lift:hover {
+      transform: none;
+    }
+  }
+
   .hero-gradient {
     background: linear-gradient(135deg, #0a6fe8 0%, #005fcc 48%, #00489a 100%);
   }

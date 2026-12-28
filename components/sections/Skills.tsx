@@ -36,7 +36,7 @@ export function Skills() {
 
         <div className="mt-16 grid gap-6 md:grid-cols-2 lg:grid-cols-3" data-reveal>
           {skillCategories.map((category) => (
-            <div key={category.title} className="rounded-xl border border-line bg-surface p-6 shadow-sm">
+            <div key={category.title} className="card-lift rounded-xl border border-line bg-surface p-6 shadow-sm">
               <h3 className="border-b border-slate-300 pb-3 text-[1.05rem] font-semibold text-ink dark:border-line">
                 {category.title}
               </h3>

@@ -21,7 +21,7 @@ export function ProjectCard({ project }: { project: Project }) {
   const hasLinks = Boolean(project.repo || project.demo);
 
   return (
-    <article className="flex h-full flex-col overflow-hidden rounded-xl border border-line bg-surface shadow-sm">
+    <article className="card-lift flex h-full flex-col overflow-hidden rounded-xl border border-line bg-surface shadow-sm">
       <div aria-hidden="true" className="h-1.5 bg-linear-to-r from-[#007aff] to-[#00c7b6]" />
       <div className="flex flex-1 flex-col p-6 sm:p-7">
         <div className="flex items-start justify-between gap-4">

@@ -44,7 +44,7 @@ export function About() {
             <h3 className="mt-10 text-xl font-semibold text-ink">What I Like to Work On</h3>
             <ul className="mt-5 grid gap-4 sm:grid-cols-2">
               {focusAreas.map((area) => (
-                <li key={area.title} className="rounded-xl border border-line bg-surface p-5 shadow-sm">
+                <li key={area.title} className="card-lift rounded-xl border border-line bg-surface p-5 shadow-sm">
                   <h4 className="text-lg font-semibold text-brand">{area.title}</h4>
                   <p className="mt-1.5 text-[0.95rem] leading-relaxed text-muted">{area.description}</p>
                 </li>
