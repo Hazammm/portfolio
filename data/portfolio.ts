@@ -358,6 +358,18 @@ export const projects: Project[] = [
     tags: ["Python", "Pandas", "Jupyter", "Google Colab"],
     repo: "https://github.com/Hazammm/flyrank-ml-internship",
   },
+  {
+    title: "QDrive",
+    group: "software",
+    label: "AI Platform / QA Testing",
+    summary: "An AI-powered vehicle rental platform with search, reservations and customer-facing workflows.",
+    highlights: [
+      "Performed functional, regression and integration testing to validate features and identify defects",
+      "Tested AI-driven functionality, evaluating behaviour, accuracy and edge cases across the platform",
+      "Collaborated with engineering teams to debug issues, validate releases and improve reliability",
+    ],
+    tags: ["QA Testing", "Regression Testing", "Integration Testing", "AI Evaluation", "Web Applications"],
+  },
 ];
 
 export const proficiencies: Proficiency[] = [
