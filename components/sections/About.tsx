@@ -2,7 +2,6 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { GitHubIcon, LinkedInIcon, MailIcon, MapPinIcon } from "@/components/ui/Icons";
 import {
   about,
-  certifications,
   commitsThisYear,
   education,
   focusAreas,
@@ -65,23 +64,6 @@ export function About() {
                       {item.details?.length ? (
                         <p className="mt-1 text-[0.95rem] text-body">{item.details.join(" · ")}</p>
                       ) : null}
-                    </li>
-                  ))}
-                </ul>
-              </>
-            ) : null}
-
-            {certifications.length > 0 ? (
-              <>
-                <h3 className="mt-10 text-xl font-semibold text-ink">Certifications</h3>
-                <ul className="mt-5 grid gap-3 sm:grid-cols-2">
-                  {certifications.map((cert) => (
-                    <li
-                      key={cert.name}
-                      className="rounded-lg border border-l-[3px] border-line border-l-brand bg-surface px-4 py-3 shadow-sm"
-                    >
-                      <p className="leading-snug font-semibold text-ink">{cert.name}</p>
-                      {cert.issuer ? <p className="mt-0.5 text-sm text-muted">{cert.issuer}</p> : null}
                     </li>
                   ))}
                 </ul>
