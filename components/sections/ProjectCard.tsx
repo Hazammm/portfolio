@@ -2,7 +2,24 @@ import { ExternalIcon, GitHubIcon } from "@/components/ui/Icons";
 import { formatMonth } from "@/lib/site";
 import type { Project } from "@/data/portfolio";
 
+function CardLink({ href, label, title, icon }: { href: string; label: string; title: string; icon: React.ReactNode }) {
+  return (
+    <a
+      href={href}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="inline-flex items-center gap-2 font-medium text-brand hover:underline"
+    >
+      {icon}
+      {label}
+      <span className="sr-only">: {title}</span>
+    </a>
+  );
+}
+
 export function ProjectCard({ project }: { project: Project }) {
+  const hasLinks = Boolean(project.repo || project.demo);
+
   return (
     <article className="flex h-full flex-col overflow-hidden rounded-xl border border-line bg-surface shadow-sm">
       <div aria-hidden="true" className="h-1.5 bg-linear-to-r from-[#007aff] to-[#00c7b6]" />
@@ -38,33 +55,26 @@ export function ProjectCard({ project }: { project: Project }) {
               </li>
             ))}
           </ul>
-          {project.repo || project.demo ? (
-          <div className="mt-5 flex flex-wrap gap-x-6 gap-y-2">
-            {project.repo ? (
-              <a
-                href={project.repo}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 font-medium text-brand hover:underline"
-              >
-                <GitHubIcon className="size-[18px]" />
-                View on GitHub
-                <span className="sr-only">: {project.title}</span>
-              </a>
-            ) : null}
-            {project.demo ? (
-              <a
-                href={project.demo}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 font-medium text-brand hover:underline"
-              >
-                <ExternalIcon className="size-[18px]" />
-                Live Demo
-                <span className="sr-only">: {project.title}</span>
-              </a>
-            ) : null}
-          </div>
+
+          {hasLinks ? (
+            <div className="mt-5 flex flex-wrap gap-x-6 gap-y-2">
+              {project.repo ? (
+                <CardLink
+                  href={project.repo}
+                  label="View on GitHub"
+                  title={project.title}
+                  icon={<GitHubIcon className="size-[18px]" />}
+                />
+              ) : null}
+              {project.demo ? (
+                <CardLink
+                  href={project.demo}
+                  label="Live Demo"
+                  title={project.title}
+                  icon={<ExternalIcon className="size-[18px]" />}
+                />
+              ) : null}
+            </div>
           ) : null}
         </div>
       </div>
