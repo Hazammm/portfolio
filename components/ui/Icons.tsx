@@ -93,3 +93,11 @@ export function ExternalIcon(props: IconProps) {
     </Stroke>
   );
 }
+
+export function ArrowUpIcon(props: IconProps) {
+  return (
+    <Stroke {...props}>
+      <path d="M12 19V5m0 0-6 6m6-6 6 6" />
+    </Stroke>
+  );
+}

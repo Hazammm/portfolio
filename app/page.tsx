@@ -8,6 +8,7 @@ import { Skills } from "@/components/sections/Skills";
 import { Achievements } from "@/components/sections/Achievements";
 import { Contact } from "@/components/sections/Contact";
 import { RevealObserver } from "@/components/ui/RevealObserver";
+import { BackToTop } from "@/components/ui/BackToTop";
 import { profile } from "@/data/portfolio";
 
 export default function Home() {
@@ -30,6 +31,7 @@ export default function Home() {
         <Contact />
       </main>
       <Footer profile={profile} />
+      <BackToTop />
       <RevealObserver />
     </>
   );
