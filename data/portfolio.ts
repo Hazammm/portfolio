@@ -370,6 +370,21 @@ export const projects: Project[] = [
     ],
     tags: ["QA Testing", "Regression Testing", "Integration Testing", "AI Evaluation", "Web Applications"],
   },
+  {
+    title: "Portfolio Website",
+    group: "software",
+    label: "Web / Personal Site",
+    started: "2026-12",
+    summary: "This site: a fast, accessible portfolio built with the Next.js App Router and deployed on Vercel.",
+    highlights: [
+      "Built with Next.js 16, React 19, TypeScript and Tailwind CSS v4, prerendered as static pages",
+      "Keeps all content in one typed data file, with project filters that sync to shareable URLs",
+      "Supports light and dark themes, keyboard navigation and reduced-motion preferences",
+      "Ships SEO metadata and a generated social preview image, deployed on every push to main",
+    ],
+    tags: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Vercel"],
+    demo: "https://hazamliaqat-portfolio.vercel.app",
+  },
 ];
 
 export const proficiencies: Proficiency[] = [
