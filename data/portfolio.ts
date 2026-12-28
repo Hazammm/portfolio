@@ -59,8 +59,8 @@ export type Project = {
 
 export type SkillCategory = { title: string; skills: string[] };
 
-/** A bar in "Most used in my projects": counts the projects whose tags include any of `match`. */
-export type UsageBar = { label: string; match: string[]; color: string };
+/** A "Core Proficiencies" bar. `level` is a self-assessed 0–100 score. */
+export type Proficiency = { label: string; level: number; color: string };
 
 export type Achievement = { title: string; detail: string; href?: string };
 
@@ -344,15 +344,15 @@ export const projects: Project[] = [
   },
 ];
 
-export const usageBars: UsageBar[] = [
-  { label: "Python", match: ["Python"], color: "#3776ab" },
-  { label: "LLMs & agents", match: ["LLMs", "LangGraph", "Gemini", "RAG"], color: "#7c3aed" },
-  { label: "JavaScript & TypeScript", match: ["JavaScript", "TypeScript"], color: "#d4a017" },
-  { label: "FastAPI", match: ["FastAPI"], color: "#009688" },
-  { label: "SQL databases", match: ["PostgreSQL", "MySQL", "SQLite"], color: "#0284c7" },
-  { label: "Deep learning", match: ["Deep Learning", "PyTorch"], color: "#ee4c2c" },
-  { label: "scikit-learn", match: ["scikit-learn"], color: "#f7931e" },
-  { label: "Docker", match: ["Docker"], color: "#2496ed" },
+export const proficiencies: Proficiency[] = [
+  { label: "Python", level: 90, color: "#3776ab" },
+  { label: "Machine Learning", level: 85, color: "#06b6d4" },
+  { label: "LLMs & RAG", level: 85, color: "#8b5cf6" },
+  { label: "Deep Learning", level: 80, color: "#ee4c2c" },
+  { label: "FastAPI & REST APIs", level: 80, color: "#009688" },
+  { label: "Cybersecurity", level: 75, color: "#22c55e" },
+  { label: "SQL & Databases", level: 75, color: "#f59e0b" },
+  { label: "Docker & Linux", level: 70, color: "#2496ed" },
 ];
 
 export const skillCategories: SkillCategory[] = [
