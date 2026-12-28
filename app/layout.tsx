@@ -11,7 +11,7 @@ const inter = Inter({
   display: "swap",
 });
 
-const title = `${profile.name} | AI Engineer`;
+const title = `${profile.name} | AI Engineer & Certified Ethical Hacker`;
 const description =
   "Hazam Liaqat is an AI engineer building LLM applications, AI agents and RAG systems with LangGraph, FastAPI and MCP, and a Certified Ethical Hacker (CEH).";
 
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title,
   description,
-  applicationName: `${profile.name} Portfolio`,
+  applicationName: profile.name,
   authors: [{ name: profile.name, url: profile.github }],
   creator: profile.name,
   keywords: [
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     url: "/",
     title,
     description,
-    siteName: `${profile.name} Portfolio`,
+    siteName: profile.name,
     locale: "en_US",
   },
   twitter: {
