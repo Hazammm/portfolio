@@ -1,10 +1,6 @@
-# Hazam Liaqat | Portfolio
-
-Personal portfolio of **Hazam Liaqat**, AI Engineer and Certified Ethical Hacker (CEH).
+# Portfolio
 
 **Live site:** [hazamliaqat-portfolio.vercel.app](https://hazamliaqat-portfolio.vercel.app)
-
-![Portfolio preview](docs/preview.jpg)
 
 ## Tech Stack
 
@@ -44,7 +40,6 @@ public/       static files, including the resume
 docs/         README assets
 ```
 
-All content (profile, experience, projects, skills and education) lives in [`data/portfolio.ts`](data/portfolio.ts).
 
 ## Contact
 
