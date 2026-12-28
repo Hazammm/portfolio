@@ -5,7 +5,7 @@ import type { Project } from "@/data/portfolio";
 export function ProjectCard({ project }: { project: Project }) {
   return (
     <article className="flex h-full flex-col overflow-hidden rounded-xl border border-line bg-surface shadow-sm">
-      <div aria-hidden="true" className="h-1.5 bg-linear-to-r from-[#0a6fe8] to-accent" />
+      <div aria-hidden="true" className="h-1.5 bg-linear-to-r from-[#007aff] to-[#00c7b6]" />
       <div className="flex flex-1 flex-col p-6 sm:p-7">
         <div className="flex items-start justify-between gap-4">
           <h4 className="text-xl font-semibold text-balance text-ink" translate="no">
@@ -15,7 +15,7 @@ export function ProjectCard({ project }: { project: Project }) {
             {formatMonth(project.started)}
           </span>
         </div>
-        <p className="mt-1 text-sm font-medium text-accent-ink">{project.label}</p>
+        <p className="mt-1 text-sm font-medium text-cyan">{project.label}</p>
 
         <p className="mt-4 leading-relaxed">{project.summary}</p>
 

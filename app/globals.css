@@ -17,6 +17,7 @@
   --brand-soft: #e8f1fd;
   --accent: #00bfae;
   --accent-ink: #0f766e;
+  --cyan: #00a99d;
   --accent-soft: #e6f8f6;
   --chip: #f1f5f9;
   --chip-ink: #334155;
@@ -37,6 +38,7 @@
   --brand-soft: rgb(96 165 250 / 0.12);
   --accent: #14b8a6;
   --accent-ink: #2dd4bf;
+  --cyan: #2dd4bf;
   --accent-soft: rgb(45 212 191 / 0.1);
   --chip: #273449;
   --chip-ink: #cbd5e1;
@@ -59,6 +61,7 @@
   --color-brand-soft: var(--brand-soft);
   --color-accent: var(--accent);
   --color-accent-ink: var(--accent-ink);
+  --color-cyan: var(--cyan);
   --color-accent-soft: var(--accent-soft);
   --color-chip: var(--chip);
   --color-chip-ink: var(--chip-ink);
