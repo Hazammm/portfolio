@@ -8,6 +8,15 @@ import { ThemeToggle } from "@/components/ui/ThemeToggle";
 export function Navbar({ name }: { name: string }) {
   const [active, setActive] = useState("");
   const [open, setOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+
+  // Lift the header off the page once the visitor scrolls.
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 8);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
 
   // Highlight the nav link of the section in the middle of the screen.
   useEffect(() => {
@@ -48,7 +57,11 @@ export function Navbar({ name }: { name: string }) {
   }, [open]);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-line bg-header backdrop-blur-md">
+    <header
+      className={`sticky top-0 z-50 border-b border-line bg-header backdrop-blur-md transition-shadow duration-300 ${
+        scrolled ? "shadow-md shadow-slate-900/5 dark:shadow-black/30" : ""
+      }`}
+    >
       <nav aria-label="Main" className="shell flex h-16 items-center justify-between">
         <a href="#top" translate="no" className="text-xl font-bold tracking-tight text-ink sm:text-2xl">
           {name}
