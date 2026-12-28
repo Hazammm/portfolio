@@ -80,15 +80,15 @@ export const profile: Profile = {
 };
 
 export const about: string[] = [
-  "I’m an AI engineer and Computer Science student at the University of the Punjab. I build clean, reliable and scalable AI systems that solve real-world problems, and I care about the whole path from raw data to something people can use, not only the model in the middle.",
-  "At FlyRank AI I built LLM and RAG systems, and the APIs that serve them, on a live production application. In my own work I build LLM agents and developer tools: an AI teammate that acts inside a team workspace under the same permissions as people, a pipeline that repairs code broken by dependency updates, and an API that turns rough prompts into sharp ones.",
-  "I’m also a Certified Ethical Hacker (CEH). At IT Pinch I worked on incident response, network traffic analysis and vulnerability assessments, so security is part of how I design every system. I’m open to freelance projects and new roles.",
+  "I’m an AI engineer who builds LLM applications, AI agents and RAG systems in Python. I turn messy data into clear answers, and I focus on the parts that make generative AI work in production: retrieval, tool calling, testing and guardrails.",
+  "I started working as a machine learning engineer after my fourth semester of Computer Science at the University of the Punjab, which gave me strong foundations in problem-solving and software development. My first startup is SYNK AI, an agentic AI workspace designed to replace Slack, Jira, Notion and Toggl, so startups pay for one subscription instead of four. I built its LangGraph agent, which uses tool calling to create tickets, assign work and write docs.",
+  "I’m also a Certified Ethical Hacker (CEH), and I love contributing to open source, where my work has been recognised by XERJ. I’m open to AI Engineer and Machine Learning Engineer roles. If you’re building with LLMs or AI agents, let’s connect.",
 ];
 
 export const focusAreas: FocusArea[] = [
   {
     title: "LLM Agents & RAG",
-    description: "Tool-calling agents, RAG pipelines and LLM-powered developer tools built with LangGraph, FastAPI and Gemini.",
+    description: "Tool-calling agents, RAG pipelines and MCP integrations built with LangGraph and FastAPI, with testing and guardrails.",
   },
   {
     title: "Machine & Deep Learning",
