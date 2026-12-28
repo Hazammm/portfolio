@@ -82,7 +82,8 @@ export const profile: Profile = {
 
 export const about: string[] = [
   "I’m an AI engineer who builds LLM applications, AI agents and RAG systems in Python. I turn messy data into clear answers, and I focus on the parts that make generative AI work in production: retrieval, tool calling, testing and guardrails.",
-  "I started working as a machine learning engineer after my fourth semester of Computer Science at the University of the Punjab, which gave me strong foundations in problem-solving and software development. My first startup is SYNK AI, an agentic AI workspace designed to replace Slack, Jira, Notion and Toggl, so startups pay for one subscription instead of four. I built its LangGraph agent, which uses tool calling to create tickets, assign work and write docs.",
+  "I started working as a machine learning engineer after my fourth semester of Computer Science at the University of the Punjab, which gave me strong foundations in problem-solving and software development.",
+  "My first startup is SYNK AI, an agentic AI workspace that replaces Slack, Jira, Notion and Toggl, so startups pay for one subscription instead of four. I built its LangGraph agent, which uses tool calling to create tickets, assign work and write docs.",
   "I’m also a Certified Ethical Hacker (CEH), and I love contributing to open source, where my work has been recognised by XERJ. I’m open to AI Engineer and Machine Learning Engineer roles. If you’re building with LLMs or AI agents, let’s connect.",
 ];
 
