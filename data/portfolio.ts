@@ -452,6 +452,10 @@ export const skillCategories: SkillCategory[] = [
     skills: [
       "LLMs",
       "RAG",
+      "AI Agents",
+      "Tool Calling",
+      "MCP (Model Context Protocol)",
+      "Generative AI",
       "LangGraph",
       "LangChain",
       "NLP",
@@ -476,6 +480,7 @@ export const skillCategories: SkillCategory[] = [
       "Vulnerability Assessment",
       "Network Traffic Analysis",
       "Access Control (ACLs)",
+      "Social Engineering",
       "Ethical Hacking",
     ],
   },
@@ -485,7 +490,7 @@ export const skillCategories: SkillCategory[] = [
   },
   {
     title: "DevOps & Tools",
-    skills: ["Git", "GitHub", "Docker", "Linux (Ubuntu/Debian)", "Bash Scripting", "Vercel"],
+    skills: ["Git", "GitHub", "Docker", "Linux (Ubuntu/Debian)", "Bash Scripting", "Performance Benchmarking", "Vercel"],
   },
   {
     title: "Web & Frameworks",
