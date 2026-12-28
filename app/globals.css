@@ -137,7 +137,21 @@
   }
 
   .hero-gradient {
+    position: relative;
+    isolation: isolate;
     background: linear-gradient(135deg, #0a6fe8 0%, #005fcc 48%, #00489a 100%);
+  }
+
+  /* Soft light behind the photo and a cyan glow in the far corner, kept away from the text */
+  .hero-gradient::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background:
+      radial-gradient(circle at 86% 30%, rgb(255 255 255 / 0.16), transparent 34%),
+      radial-gradient(circle at 100% 100%, rgb(0 199 182 / 0.3), transparent 42%);
   }
 }
 
