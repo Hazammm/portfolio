@@ -117,19 +117,6 @@ export const education: Education[] = [
 
 export const experience: Experience[] = [
   {
-    company: "Freelance",
-    role: "AI Engineer",
-    location: "Remote",
-    period: "Open to projects",
-    type: "Freelance",
-    highlights: [
-      "Build custom machine learning models and AI-powered web and backend systems for individuals, startups and businesses",
-      "Deliver computer vision solutions for face recognition, detection and classification",
-      "Build speech features: speech-to-text, text-to-speech and voice processing",
-      "Guide clients on model optimisation, evaluation and deployment",
-    ],
-  },
-  {
     company: "FlyRank AI",
     role: "Machine Learning Engineer (Internship)",
     location: "Remote",
@@ -152,6 +139,16 @@ export const experience: Experience[] = [
       "Monitored network traffic with Wireshark and identified anomalous patterns and intrusion attempts",
       "Conducted vulnerability assessments on internal systems and documented findings for remediation",
       "Implemented access control lists (ACLs) and managed user privilege policies",
+    ],
+  },
+  {
+    company: "Fiverr",
+    role: "Project Manager (Freelance)",
+    period: "Nov 2023 – Apr 2026",
+    type: "Freelance",
+    highlights: [
+      "Managed end-to-end delivery of technical projects, coordinating timelines, requirements and client deliverables",
+      "Communicated with international clients to gather specifications and keep every project aligned",
     ],
   },
 ];
