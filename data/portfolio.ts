@@ -13,8 +13,6 @@ export type Profile = {
   quote: string;
   linkedin: string;
   github: string;
-  /** City and country, shown in the Connect card. Optional. */
-  location?: string;
   /** Optional. Shown in the Connect card and Contact section when set. */
   email?: string;
   /** Optional. Path to a PDF in /public (e.g. "/resume.pdf"). Adds a "Download CV" button. */
@@ -75,7 +73,6 @@ export const profile: Profile = {
   quote: "If you have an idea, I can turn it into a working AI product.",
   linkedin: "https://www.linkedin.com/in/hazamliaqat",
   github: "https://github.com/Hazammm",
-  location: "Jhelum, Punjab, Pakistan",
   email: "bscsf23m01@gmail.com",
   resumeUrl: "/Hazam_Liaqat_Resume.pdf",
 };
