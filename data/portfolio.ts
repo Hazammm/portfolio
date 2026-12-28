@@ -401,15 +401,18 @@ export const projects: Project[] = [
   },
   {
     title: "QDrive",
-    group: "software",
-    label: "AI Platform / QA Testing",
-    summary: "An AI-powered vehicle rental platform with search, reservations and customer-facing workflows.",
+    group: "genai",
+    label: "Generative AI / QA Testing",
+    started: "2026-06",
+    summary:
+      "An AI-powered vehicle rental platform with search, reservations and customer-facing workflows, built with chimpgroup.",
     highlights: [
+      "Volunteered as a Gen AI engineer and QA specialist, contributing to the platform’s AI-powered features",
       "Performed functional, regression and integration testing to validate features and identify defects",
       "Tested AI-driven functionality, evaluating behaviour, accuracy and edge cases across the platform",
-      "Collaborated with engineering teams to debug issues, validate releases and improve reliability",
+      "Reported defects and validated bug fixes with the engineering team to improve reliability",
     ],
-    tags: ["QA Testing", "Regression Testing", "Integration Testing", "AI Evaluation", "Web Applications"],
+    tags: ["Generative AI", "QA Testing", "Regression Testing", "Integration Testing", "AI Evaluation"],
   },
   {
     title: "Portfolio Website",
