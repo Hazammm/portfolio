@@ -1,7 +1,3 @@
-# Portfolio
-
-**Live site:** [hazamliaqat-portfolio.vercel.app](https://hazamliaqat-portfolio.vercel.app)
-
 ## Tech Stack
 
 - [Next.js 16](https://nextjs.org) (App Router) and React 19
