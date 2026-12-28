@@ -10,8 +10,8 @@ export function Contact() {
             Let’s Work Together
           </h2>
           <p className="mt-4 max-w-2xl text-lg leading-relaxed">
-            Looking for a reliable AI engineer for your next project? Tell me what you’re building, and I’ll
-            help turn it into a working AI product.
+            I’m open to AI Engineer and Machine Learning Engineer roles. If you’re building with LLMs or AI
+            agents, let’s connect.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <a
