@@ -11,9 +11,11 @@ export function ProjectCard({ project }: { project: Project }) {
           <h4 className="text-xl font-semibold text-balance text-ink" translate="no">
             {project.title}
           </h4>
-          <span className="shrink-0 rounded-full bg-brand-soft px-2.5 py-1 text-xs font-medium whitespace-nowrap text-brand">
-            {formatMonth(project.started)}
-          </span>
+          {project.started ? (
+            <span className="shrink-0 rounded-full bg-brand-soft px-2.5 py-1 text-xs font-medium whitespace-nowrap text-brand">
+              {formatMonth(project.started)}
+            </span>
+          ) : null}
         </div>
         <p className="mt-1 text-sm font-medium text-cyan">{project.label}</p>
 
@@ -36,17 +38,20 @@ export function ProjectCard({ project }: { project: Project }) {
               </li>
             ))}
           </ul>
+          {project.repo || project.demo ? (
           <div className="mt-5 flex flex-wrap gap-x-6 gap-y-2">
-            <a
-              href={project.repo}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 font-medium text-brand hover:underline"
-            >
-              <GitHubIcon className="size-[18px]" />
-              View on GitHub
-              <span className="sr-only">: {project.title}</span>
-            </a>
+            {project.repo ? (
+              <a
+                href={project.repo}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 font-medium text-brand hover:underline"
+              >
+                <GitHubIcon className="size-[18px]" />
+                View on GitHub
+                <span className="sr-only">: {project.title}</span>
+              </a>
+            ) : null}
             {project.demo ? (
               <a
                 href={project.demo}
@@ -60,6 +65,7 @@ export function ProjectCard({ project }: { project: Project }) {
               </a>
             ) : null}
           </div>
+          ) : null}
         </div>
       </div>
     </article>

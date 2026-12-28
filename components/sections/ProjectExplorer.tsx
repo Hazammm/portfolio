@@ -24,7 +24,7 @@ export function ProjectExplorer({
       ...group,
       items: projects
         .filter((project) => project.group === group.id)
-        .sort((a, b) => b.started.localeCompare(a.started)),
+        .sort((a, b) => (b.started ?? "").localeCompare(a.started ?? "")),
     }))
     .filter((group) => group.items.length > 0);
 
@@ -88,7 +88,7 @@ export function ProjectExplorer({
             <h3 className="inline-block border-b-2 border-accent pb-2 text-2xl font-semibold text-ink">{group.title}</h3>
             <ul className="mt-8 grid gap-6 md:grid-cols-2">
               {group.items.map((project) => (
-                <li key={project.repo}>
+                <li key={project.title}>
                   <ProjectCard project={project} />
                 </li>
               ))}

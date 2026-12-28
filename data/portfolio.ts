@@ -48,12 +48,13 @@ export type Project = {
   group: ProjectGroup;
   /** Short category line shown under the title. */
   label: string;
-  /** Month the project started, as YYYY-MM. */
-  started: string;
+  /** Month the project started, as YYYY-MM. Optional. */
+  started?: string;
   summary: string;
   highlights: string[];
   tags: string[];
-  repo: string;
+  /** GitHub repository. Optional for private or client work. */
+  repo?: string;
   demo?: string;
 };
 
