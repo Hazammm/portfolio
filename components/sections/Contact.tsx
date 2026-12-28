@@ -17,7 +17,7 @@ export function Contact() {
             <a
               href={profile.linkedin}
               target="_blank"
-              rel="noopener noreferrer"
+              rel="me noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-lg bg-white px-6 py-3 font-semibold text-[#0058c4] shadow-sm transition-colors hover:bg-blue-50 focus-visible:outline-white"
             >
               <LinkedInIcon className="size-5" />
@@ -35,7 +35,7 @@ export function Contact() {
             <a
               href={profile.github}
               target="_blank"
-              rel="noopener noreferrer"
+              rel="me noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-lg border-2 border-white px-6 py-2.5 font-semibold transition-colors hover:bg-white/10 focus-visible:outline-white"
             >
               <GitHubIcon className="size-5" />

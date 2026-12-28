@@ -91,7 +91,7 @@ export function About() {
                   <li key={item.label}>
                     <a
                       href={item.href}
-                      {...(item.href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                      {...(item.href.startsWith("http") ? { target: "_blank", rel: "me noopener noreferrer" } : {})}
                       className="inline-flex items-center gap-3 text-body transition-colors hover:text-brand"
                     >
                       {item.icon}

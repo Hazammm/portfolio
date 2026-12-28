@@ -34,7 +34,7 @@ export function Footer({ profile }: { profile: Profile }) {
             <a
               href={profile.linkedin}
               target="_blank"
-              rel="noopener noreferrer"
+              rel="me noopener noreferrer"
               aria-label="LinkedIn"
               className="text-slate-400 transition-colors hover:text-white"
             >
@@ -43,7 +43,7 @@ export function Footer({ profile }: { profile: Profile }) {
             <a
               href={profile.github}
               target="_blank"
-              rel="noopener noreferrer"
+              rel="me noopener noreferrer"
               aria-label="GitHub"
               className="text-slate-400 transition-colors hover:text-white"
             >
