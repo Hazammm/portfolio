@@ -37,7 +37,6 @@ data/         portfolio.ts, all site content
 lib/          shared helpers
 assets/       images
 public/       static files, including the resume
-docs/         README assets
 ```
 
 
