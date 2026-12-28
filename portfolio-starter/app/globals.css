@@ -1,0 +1,165 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Semantic color tokens: light values here, dark values under .dark */
+:root {
+  --page: #f1f5f9;
+  --page-alt: #e2e8f0;
+  --surface: #ffffff;
+  --surface-muted: #f8fafc;
+  --line: #e2e8f0;
+  --ink: #262b33;
+  --body: #334155;
+  --muted: #475569;
+  --brand: #0066dd;
+  --brand-strong: #0057bd;
+  --brand-soft: #e8f1fd;
+  --accent: #00bfae;
+  --accent-ink: #0f766e;
+  --accent-soft: #e6f8f6;
+  --chip: #f1f5f9;
+  --chip-ink: #334155;
+  --header: rgb(255 255 255 / 0.9);
+}
+
+.dark {
+  --page: #0f172a;
+  --page-alt: #121c31;
+  --surface: #1e293b;
+  --surface-muted: #24324a;
+  --line: #334155;
+  --ink: #f8fafc;
+  --body: #cbd5e1;
+  --muted: #94a3b8;
+  --brand: #60a5fa;
+  --brand-strong: #60a5fa;
+  --brand-soft: rgb(96 165 250 / 0.12);
+  --accent: #14b8a6;
+  --accent-ink: #2dd4bf;
+  --accent-soft: rgb(45 212 191 / 0.1);
+  --chip: #273449;
+  --chip-ink: #cbd5e1;
+  --header: rgb(15 23 42 / 0.9);
+  color-scheme: dark;
+}
+
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --color-page: var(--page);
+  --color-page-alt: var(--page-alt);
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-body: var(--body);
+  --color-muted: var(--muted);
+  --color-brand: var(--brand);
+  --color-brand-strong: var(--brand-strong);
+  --color-brand-soft: var(--brand-soft);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-accent-soft: var(--accent-soft);
+  --color-chip: var(--chip);
+  --color-chip-ink: var(--chip-ink);
+  --color-header: var(--header);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 4.5rem;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-page font-sans text-body antialiased;
+  }
+
+  a,
+  button {
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: rgb(0 102 221 / 0.15);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--brand);
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+@layer components {
+  /* Page container: 80rem wide, with side gutters on smaller screens */
+  .shell {
+    width: min(80rem, 100% - 2.5rem);
+    margin-inline: auto;
+  }
+
+  @media (min-width: 40rem) {
+    .shell {
+      width: min(80rem, 100% - 4rem);
+    }
+  }
+
+  .hero-gradient {
+    background: linear-gradient(135deg, #0a6fe8 0%, #005fcc 48%, #00489a 100%);
+  }
+}
+
+/* Reveal-on-scroll. Only applies once the inline script has added .js, so content never hides without JavaScript. */
+.js [data-reveal] {
+  opacity: 0;
+  transform: translateY(14px);
+  transition:
+    opacity 0.6s ease,
+    transform 0.6s ease;
+}
+
+.js [data-reveal].is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* Skill bars grow from the left when revealed (transform only, so it stays on the compositor) */
+.usage-fill {
+  width: var(--fill);
+  transform-origin: left center;
+}
+
+.js [data-reveal] .usage-fill {
+  transform: scaleX(0);
+  transition: transform 1s cubic-bezier(0.22, 1, 0.36, 1) 0.15s;
+}
+
+.js [data-reveal].is-visible .usage-fill {
+  transform: none;
+}
+
+.caret {
+  animation: caret-blink 1s steps(1) infinite;
+}
+
+@keyframes caret-blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js [data-reveal],
+  .js [data-reveal] .usage-fill {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .caret {
+    animation: none;
+  }
+}
