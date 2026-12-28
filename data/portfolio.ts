@@ -68,6 +68,7 @@ export const profile: Profile = {
   quote: "If you have an idea, I can turn it into a working AI product.",
   linkedin: "https://www.linkedin.com/in/hazamliaqat",
   github: "https://github.com/Hazammm",
+  email: "bscsf23m01@gmail.com",
   resumeUrl: "/Hazam_Liaqat_Resume.pdf",
 };
 
