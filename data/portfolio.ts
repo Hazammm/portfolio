@@ -122,6 +122,18 @@ export const certifications: Certification[] = [{ name: "Certified Ethical Hacke
 
 export const experience: Experience[] = [
   {
+    company: "SYNK",
+    role: "AI Engineer",
+    location: "United States · Remote",
+    period: "Sep 2026 – Nov 2026",
+    type: "Full-time",
+    highlights: [
+      "Built the LangGraph agent for SYNK AI, an agentic workspace designed to replace Slack, Jira, Notion and Toggl for startups",
+      "Used tool calling so the agent creates tickets, assigns work and writes docs",
+      "Worked on AI that generated interactive virtual worlds with avatars and spatial audio",
+    ],
+  },
+  {
     company: "FlyRank AI",
     role: "Machine Learning Engineer (Internship)",
     location: "Remote",
