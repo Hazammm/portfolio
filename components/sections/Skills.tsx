@@ -36,14 +36,16 @@ export function Skills() {
 
         <div className="mt-16 grid gap-6 md:grid-cols-2 lg:grid-cols-3" data-reveal>
           {skillCategories.map((category) => (
-            <div key={category.title} className="rounded-xl border border-line bg-surface p-6 shadow-sm sm:p-7">
-              <h3 className="border-b-2 border-accent pb-3 text-lg font-semibold text-ink">{category.title}</h3>
-              <ul className="mt-5 flex flex-wrap gap-2.5">
+            <div key={category.title} className="rounded-xl border border-line bg-surface p-6 shadow-sm">
+              <h3 className="border-b border-slate-300 pb-3 text-[1.05rem] font-semibold text-ink dark:border-line">
+                {category.title}
+              </h3>
+              <ul className="mt-4 flex flex-wrap gap-2">
                 {category.skills.map((skill) => (
                   <li
                     key={skill}
                     translate="no"
-                    className="rounded-lg border border-brand/20 bg-brand-soft px-3 py-1.5 text-[0.95rem] text-brand"
+                    className="rounded-md border border-brand/20 bg-brand-soft px-2.5 py-1 text-[0.8125rem] text-brand"
                   >
                     {skill}
                   </li>
