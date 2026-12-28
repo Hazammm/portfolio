@@ -28,7 +28,7 @@ export type Education = {
   details?: string[];
 };
 
-export type Certification = { name: string; issuer: string };
+export type Certification = { name: string; issuer?: string };
 
 export type Experience = {
   company: string;
@@ -120,7 +120,13 @@ export const education: Education[] = [
   },
 ];
 
-export const certifications: Certification[] = [{ name: "Certified Ethical Hacker (CEH)", issuer: "EC-Council" }];
+export const certifications: Certification[] = [
+  { name: "Certified Ethical Hacker (CEH)", issuer: "EC-Council" },
+  { name: "Model Context Protocol: Advanced Topics" },
+  { name: "AI Fluency: Framework & Foundations" },
+  { name: "Practical Cloud Computing" },
+  { name: "Introduction to Dark Web, Anonymity, and Cryptocurrency" },
+];
 
 export const experience: Experience[] = [
   {

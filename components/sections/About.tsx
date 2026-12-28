@@ -74,11 +74,14 @@ export function About() {
             {certifications.length > 0 ? (
               <>
                 <h3 className="mt-10 text-xl font-semibold text-ink">Certifications</h3>
-                <ul className="mt-5 space-y-4">
+                <ul className="mt-5 grid gap-3 sm:grid-cols-2">
                   {certifications.map((cert) => (
-                    <li key={cert.name} className="border-l-[3px] border-brand py-1 pl-4">
-                      <p className="text-[1.05rem] font-semibold text-ink">{cert.name}</p>
-                      <p className="text-[0.95rem] text-muted">{cert.issuer}</p>
+                    <li
+                      key={cert.name}
+                      className="rounded-lg border border-l-[3px] border-line border-l-brand bg-surface px-4 py-3 shadow-sm"
+                    >
+                      <p className="leading-snug font-semibold text-ink">{cert.name}</p>
+                      {cert.issuer ? <p className="mt-0.5 text-sm text-muted">{cert.issuer}</p> : null}
                     </li>
                   ))}
                 </ul>
