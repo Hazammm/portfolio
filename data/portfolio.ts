@@ -77,27 +77,27 @@ export const profile: Profile = {
 };
 
 export const about: string[] = [
-  "I’m an AI engineer who builds clean, reliable and scalable AI systems that solve real-world problems. I care about the whole path from raw data to something people can use, not only the model in the middle.",
-  "Lately most of my time goes into LLM agents and developer tools: an AI teammate that works inside a team workspace under the same permissions as people, a pipeline that repairs code broken by dependency updates, and an API that turns rough prompts into sharp ones. I came up through computer vision, speech and classic machine learning, and I still like building from first principles, like a neural network written in plain NumPy.",
-  "I help individuals, startups and businesses turn ideas into working AI products, and I’m open to freelance projects and new roles.",
+  "I’m an AI engineer and Computer Science student at the University of the Punjab. I build clean, reliable and scalable AI systems that solve real-world problems, and I care about the whole path from raw data to something people can use, not only the model in the middle.",
+  "At FlyRank AI I built LLM and RAG systems, and the APIs that serve them, on a live production application. In my own work I build LLM agents and developer tools: an AI teammate that acts inside a team workspace under the same permissions as people, a pipeline that repairs code broken by dependency updates, and an API that turns rough prompts into sharp ones.",
+  "I’m also a Certified Ethical Hacker (CEH). At IT Pinch I worked on incident response, network traffic analysis and vulnerability assessments, so security is part of how I design every system. I’m open to freelance projects and new roles.",
 ];
 
 export const focusAreas: FocusArea[] = [
   {
-    title: "LLM Agents & Generative AI",
-    description: "Tool-calling agents, RAG assistants and LLM-powered developer tools with LangGraph, FastAPI and Gemini.",
+    title: "LLM Agents & RAG",
+    description: "Tool-calling agents, RAG pipelines and LLM-powered developer tools built with LangGraph, FastAPI and Gemini.",
   },
   {
-    title: "Computer Vision",
-    description: "Detection, recognition and classification with PyTorch and OpenCV, from vehicles to faces.",
+    title: "Machine & Deep Learning",
+    description: "Custom models for vision, speech and tabular data in PyTorch and scikit-learn, with honest evaluation.",
   },
   {
-    title: "Speech AI",
-    description: "Speech-to-text, text-to-speech and voice processing, including emotion recognition from raw audio.",
+    title: "Cybersecurity",
+    description: "Incident response, vulnerability assessment and network traffic analysis with Kali Linux, Wireshark and Nmap.",
   },
   {
-    title: "ML That Ships",
-    description: "Custom models with honest evaluation, served through FastAPI, Docker and real web apps.",
+    title: "APIs & Deployment",
+    description: "RESTful APIs with FastAPI, containerised with Docker and run on Linux in production.",
   },
 ];
 

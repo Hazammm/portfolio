@@ -16,7 +16,7 @@ export function About() {
   const quickStats = [
     { value: String(projects.length), label: "Projects Built" },
     { value: commitsThisYear, label: "Commits in 2026" },
-    { value: String(projects.filter((project) => project.group !== "software").length), label: "AI Projects" },
+    { value: "3.63", label: "GPA out of 4.0" },
     { value: String(technologies), label: "Technologies" },
   ];
 
