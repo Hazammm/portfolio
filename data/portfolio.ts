@@ -97,11 +97,21 @@ export const focusAreas: FocusArea[] = [
   },
 ];
 
-/**
- * Add your degree here and an Education block appears in the About section, for example:
- * { degree: "BS Computer Science", school: "Your University", period: "2023 – 2027", details: ["Machine Learning", "Data Structures"] }
- */
-export const education: Education[] = [];
+/** Shown in the About section, newest first. `details` are joined with a middle dot. */
+export const education: Education[] = [
+  {
+    degree: "Bachelor of Science in Computer Science",
+    school: "University of the Punjab",
+    period: "2023 – Present",
+    details: ["GPA: 3.63 / 4.0"],
+  },
+  {
+    degree: "Intermediate in Computer Science",
+    school: "Punjab College",
+    period: "2021 – 2023",
+    details: ["Batch Topper"],
+  },
+];
 
 export const experience: Experience[] = [
   {

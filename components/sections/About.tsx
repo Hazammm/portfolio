@@ -45,15 +45,17 @@ export function About() {
             {education.length > 0 ? (
               <>
                 <h3 className="mt-10 text-xl font-semibold text-ink">Education</h3>
-                <ul className="mt-5 space-y-6">
+                <ul className="mt-5 space-y-5">
                   {education.map((item) => (
-                    <li key={item.degree} className="border-l-4 border-accent pl-4">
-                      <div className="flex flex-wrap items-baseline justify-between gap-2">
-                        <p className="text-lg font-semibold text-ink">{item.degree}</p>
-                        <p className="font-medium text-brand">{item.period}</p>
+                    <li key={item.degree} className="border-l-[3px] border-accent py-1 pl-4">
+                      <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+                        <p className="text-[1.05rem] font-semibold text-ink">{item.degree}</p>
+                        <p className="text-[0.95rem] font-medium whitespace-nowrap text-brand">{item.period}</p>
                       </div>
-                      <p className="text-muted">{item.school}</p>
-                      {item.details?.length ? <p className="mt-1 text-[0.95rem]">{item.details.join(", ")}</p> : null}
+                      <p className="text-[0.95rem] text-muted">{item.school}</p>
+                      {item.details?.length ? (
+                        <p className="mt-1 text-[0.95rem] text-body">{item.details.join(" · ")}</p>
+                      ) : null}
                     </li>
                   ))}
                 </ul>
