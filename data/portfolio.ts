@@ -128,15 +128,16 @@ export const experience: Experience[] = [
     ],
   },
   {
-    company: "FlyRank",
-    role: "Machine Learning Intern",
+    company: "FlyRank AI",
+    role: "Machine Learning Engineer (Internship)",
     location: "Remote",
-    period: "Aug 2026",
+    period: "Jun 2026 – Sep 2026",
     type: "Internship",
     highlights: [
-      "Worked through FlyRank’s applied search intelligence track on Google Search ranking and discoverability, using an anonymised slice of real search data",
-      "Wrote the research question, framed the ML task and defined a data contract before modelling",
-      "Built a baseline scoring model in Google Colab and pulled the weekly work together in a capstone notebook",
+      "Developed scalable AI systems using Large Language Models and RAG pipelines for production applications",
+      "Designed and integrated RESTful APIs to support dynamic frontend functionality and AI model serving",
+      "Debugged and resolved application issues in Linux-based development and deployment environments",
+      "Delivered features iteratively within an agile team on a live production application",
     ],
   },
 ];
