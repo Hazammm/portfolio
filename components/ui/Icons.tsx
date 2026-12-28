@@ -93,12 +93,3 @@ export function ExternalIcon(props: IconProps) {
     </Stroke>
   );
 }
-
-export function CheckCircleIcon(props: IconProps) {
-  return (
-    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" {...props}>
-      <circle cx="12" cy="12" r="11" fill="currentColor" />
-      <path d="m7.5 12.5 3 3 6-6.5" fill="none" stroke="#fff" strokeWidth={2.2} strokeLinecap="round" strokeLinejoin="round" />
-    </svg>
-  );
-}
