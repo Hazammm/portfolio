@@ -205,14 +205,14 @@ export const projectGroups: { id: ProjectGroup; title: string }[] = [
 
 export const projects: Project[] = [
   {
-    title: "Synk",
+    title: "SYNK AI",
     group: "genai",
-    label: "Agentic AI / Team Workspace",
+    label: "Agentic AI / Startup Workspace",
     started: "2026-10",
     summary:
-      "A team workspace where an AI agent does the work instead of describing it: chat, issue tracking, docs and time tracking on one Next.js backend.",
+      "An agentic AI workspace designed to replace Slack, Jira, Notion and Toggl, so startups pay for one subscription instead of four.",
     highlights: [
-      "Built Synk AI, an agent with 5 workspace tools that creates and finds tickets, writes docs and searches the workspace",
+      "Built the LangGraph agent, which uses tool calling to create tickets, assign work, write docs and search the workspace",
       "Added a confirmation step before the agent edits existing data, using LangGraph interrupts with a field-by-field preview",
       "Enforced one permission function for people and the agent; the agent holds no credentials and gets a 5-minute signed token per turn",
       "Delivered live chat over Socket.IO that re-checks each recipient’s access at publish time, with revocable sessions",
@@ -499,7 +499,7 @@ export const achievements: Achievement[] = [
   },
   {
     title: "1,199 Commits in 10 Weeks",
-    detail: "Built Synk, a full team workspace with an AI agent, from first commit to release between October and December 2026.",
+    detail: "Built SYNK AI, my first startup’s agentic workspace, from first commit to release between October and December 2026.",
     href: "https://github.com/Hazammm/SYNK",
   },
   {
