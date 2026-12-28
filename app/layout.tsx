@@ -68,6 +68,7 @@ const personJsonLd = {
   ...(profile.email ? { email: `mailto:${profile.email}` } : {}),
   sameAs: [profile.linkedin, profile.github],
   alumniOf: { "@type": "CollegeOrUniversity", name: "University of the Punjab" },
+  address: { "@type": "PostalAddress", addressLocality: "Jhelum", addressRegion: "Punjab", addressCountry: "PK" },
   hasCredential: {
     "@type": "EducationalOccupationalCredential",
     name: "Certified Ethical Hacker (CEH)",

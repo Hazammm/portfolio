@@ -1,5 +1,5 @@
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { GitHubIcon, LinkedInIcon, MailIcon } from "@/components/ui/Icons";
+import { GitHubIcon, LinkedInIcon, MailIcon, MapPinIcon } from "@/components/ui/Icons";
 import {
   about,
   certifications,
@@ -117,6 +117,12 @@ export function About() {
                     </a>
                   </li>
                 ))}
+                {profile.location ? (
+                  <li className="flex items-center gap-3 text-body">
+                    <MapPinIcon className="size-5 text-muted" />
+                    {profile.location}
+                  </li>
+                ) : null}
               </ul>
             </div>
           </aside>
