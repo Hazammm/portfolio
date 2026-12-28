@@ -135,8 +135,8 @@ export const experience: Experience[] = [
   },
   {
     company: "FlyRank AI",
-    role: "Machine Learning Engineer (Internship)",
-    location: "Remote",
+    role: "Machine Learning Engineer",
+    location: "United States · Remote",
     period: "Jun 2026 – Sep 2026",
     type: "Internship",
     highlights: [
@@ -160,8 +160,8 @@ export const experience: Experience[] = [
   {
     company: "IT Pinch",
     role: "CHFI (Computer Hacking Forensic Investigator)",
-    location: "On-site",
-    period: "Mar 2026 – May 2026",
+    location: "Jhelum · On-site",
+    period: "Feb 2026 – May 2026",
     highlights: [
       "Assisted in incident response: threat containment, eradication and system recovery",
       "Monitored network traffic with Wireshark and identified anomalous patterns and intrusion attempts",
@@ -171,7 +171,7 @@ export const experience: Experience[] = [
   },
   {
     company: "Fiverr",
-    role: "Project Manager (Freelance)",
+    role: "Project Manager",
     period: "Nov 2023 – Apr 2026",
     type: "Freelance",
     highlights: [
