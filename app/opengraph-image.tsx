@@ -3,7 +3,7 @@ import { join } from "node:path";
 import { ImageResponse } from "next/og";
 import { profile } from "@/data/portfolio";
 
-export const alt = `${profile.name}, AI Engineer`;
+export const alt = `${profile.name}, AI Engineer and Certified Ethical Hacker`;
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -33,9 +33,11 @@ export default async function OpenGraphImage() {
       >
         <div style={{ display: "flex", flexDirection: "column", maxWidth: 640 }}>
           <div style={{ fontSize: 80, fontWeight: 700, letterSpacing: -2, lineHeight: 1.05 }}>{profile.name}</div>
-          <div style={{ fontSize: 40, fontWeight: 700, marginTop: 18, color: "#dbeafe" }}>AI Engineer</div>
+          <div style={{ fontSize: 38, fontWeight: 700, marginTop: 18, color: "#dbeafe" }}>
+            AI Engineer · Certified Ethical Hacker
+          </div>
           <div style={{ fontSize: 30, marginTop: 32, lineHeight: 1.4 }}>
-            LLM agents, computer vision, speech AI and machine learning that ships.
+            LLM agents, RAG and machine learning that ships, built with security in mind.
           </div>
         </div>
         {/* eslint-disable-next-line @next/next/no-img-element */}

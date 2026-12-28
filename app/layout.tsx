@@ -12,7 +12,7 @@ const inter = Inter({
 
 const title = `${profile.name} | AI Engineer`;
 const description =
-  "Hazam Liaqat is an AI engineer building LLM agents, computer vision and speech systems, and machine learning models that work on real data and ship to production.";
+  "Hazam Liaqat is an AI engineer and Certified Ethical Hacker (CEH) building LLM agents, RAG systems and machine learning models that ship, with security built in.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -27,7 +27,9 @@ export const metadata: Metadata = {
     "Machine Learning Engineer",
     "LLM agents",
     "Computer Vision",
-    "Speech AI",
+    "Certified Ethical Hacker",
+    "CEH",
+    "Cybersecurity",
     "Portfolio",
   ],
   alternates: { canonical: "/" },
@@ -63,8 +65,15 @@ const personJsonLd = {
   name: profile.name,
   jobTitle: "AI Engineer",
   url: siteUrl,
+  ...(profile.email ? { email: `mailto:${profile.email}` } : {}),
   sameAs: [profile.linkedin, profile.github],
-  knowsAbout: ["Machine Learning", "Deep Learning", "LLM Agents", "Computer Vision", "Speech AI"],
+  alumniOf: { "@type": "CollegeOrUniversity", name: "University of the Punjab" },
+  hasCredential: {
+    "@type": "EducationalOccupationalCredential",
+    name: "Certified Ethical Hacker (CEH)",
+    recognizedBy: { "@type": "Organization", name: "EC-Council" },
+  },
+  knowsAbout: ["Machine Learning", "Deep Learning", "LLM Agents", "RAG", "Cybersecurity", "Computer Vision"],
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
