@@ -5,6 +5,9 @@ export const siteUrl: string =
     ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
     : "http://localhost:3000");
 
+/** Visit counter badge shown in the footer (hits.sh counts one hit per page view). */
+export const visitCounterUrl = "https://hits.sh/hazamliaqat-portfolio.vercel.app.svg?label=visits";
+
 export const navItems = [
   { id: "about", label: "About" },
   { id: "experience", label: "Experience" },

@@ -1,4 +1,5 @@
-import { navItems } from "@/lib/site";
+import { navItems, visitCounterUrl } from "@/lib/site";
+import { VisitCounter } from "@/components/ui/VisitCounter";
 import { GitHubIcon, LinkedInIcon, MailIcon } from "@/components/ui/Icons";
 import type { Profile } from "@/data/portfolio";
 
@@ -57,6 +58,7 @@ export function Footer({ profile }: { profile: Profile }) {
                 <MailIcon className="size-6" />
               </a>
             ) : null}
+            <VisitCounter src={visitCounterUrl} />
           </div>
         </div>
       </div>
