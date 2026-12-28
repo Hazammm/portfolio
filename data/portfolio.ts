@@ -66,7 +66,7 @@ export type Achievement = { title: string; detail: string; href?: string };
 
 export const profile: Profile = {
   name: "Hazam Liaqat",
-  roles: ["AI Engineer", "Machine Learning Engineer", "Deep Learning Enthusiast"],
+  roles: ["AI Engineer", "Machine Learning Engineer", "Certified Ethical Hacker"],
   headline:
     "I build custom machine learning models and AI-powered products that work on real, messy data and can actually be deployed.",
   quote: "If you have an idea, I can turn it into a working AI product.",

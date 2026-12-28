@@ -2,17 +2,14 @@ import Image from "next/image";
 import headshot from "@/assets/headshot.jpg";
 import { Typewriter } from "@/components/ui/Typewriter";
 import { DownloadIcon } from "@/components/ui/Icons";
-import { commitsThisYear, profile, projects, skillCategories } from "@/data/portfolio";
+import { commitsThisYear, experience, profile, projects } from "@/data/portfolio";
 
 export function Hero() {
-  const technologies = new Set(skillCategories.flatMap((category) => category.skills)).size;
-  const aiProjects = projects.filter((project) => project.group !== "software").length;
-
   const stats = [
     { value: String(projects.length), label: "Projects" },
     { value: commitsThisYear, label: "Commits in 2026" },
-    { value: String(technologies), label: "Technologies" },
-    { value: String(aiProjects), label: "AI projects" },
+    { value: String(experience.length), label: "Roles" },
+    { value: "CEH", label: "Certified" },
   ];
 
   return (
