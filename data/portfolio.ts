@@ -415,7 +415,7 @@ export const projects: Project[] = [
       "Ships SEO metadata and a generated social preview image, deployed on every push to main",
     ],
     tags: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Vercel"],
-    demo: "https://hazamliaqat-portfolio.vercel.app",
+    demo: "https://hazam.vercel.app",
   },
 ];
 
