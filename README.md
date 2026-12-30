@@ -1,6 +1,6 @@
 ## Tech Stack
 
-- [Next.js 16](https://nextjs.org) (App Router) and React 19
+- [Next.js 16](https://nextjs.org) and React 19
 - TypeScript
 - Tailwind CSS v4
 - Deployed on [Vercel](https://vercel.com)
@@ -34,12 +34,5 @@ lib/          shared helpers
 assets/       images
 public/       static files, including the resume
 ```
-
-
-## Contact
-
-- LinkedIn: [linkedin.com/in/hazamliaqat](https://www.linkedin.com/in/hazamliaqat)
-- GitHub: [github.com/Hazammm](https://github.com/Hazammm)
-- Email: [bscsf23m01@gmail.com](mailto:bscsf23m01@gmail.com)
 
 © 2026 Hazam Liaqat. All rights reserved.
